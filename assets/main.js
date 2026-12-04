@@ -21,6 +21,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Nav dots: colored circle before each linked article title
   var navCategoryColors = {
+    'ux-jobmarkt-november-2026-ki-entlassungen': '#E94F4E',
+    'framer-agent-design-controls-mcp': '#9182DB',
+    'visa-brand-refresh-base-design': '#2D9C8A',
     'figma-agent-figjam-slides': '#E94F4E',
     'nng-ki-design-rohdaten-vs-synthese': '#E94F4E',
     'hockey-night-in-canada-rebrand-pwhl': '#2D9C8A',
