@@ -21,6 +21,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Nav dots: colored circle before each linked article title
   var navCategoryColors = {
+    'figma-canvas-in-chatgpt': '#E94F4E',
+    'css-wrapped-2026': '#9182DB',
+    'new-york-philharmonic-rebrand-jkr': '#2D9C8A',
+    'firefox-162-view-transitions': '#9182DB',
+    'figma-agent-sicherheit-prototyping': '#E94F4E',
+    'nng-ki-mock-daten-prototypen': '#E94F4E',
+    'ki-barrierefreier-code-vertrauen': '#E94F4E',
     'ux-jobmarkt-november-2026-ki-entlassungen': '#E94F4E',
     'framer-agent-design-controls-mcp': '#9182DB',
     'visa-brand-refresh-base-design': '#2D9C8A',

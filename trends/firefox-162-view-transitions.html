@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firefox 162 schließt die Lücke: Seitenübergänge per CSS funktionieren jetzt in allen großen Browsern – Siteseeing Trend Radar</title>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="stylesheet" href="../assets/style.css?v=8">
+</head>
+<body>
+
+<nav class="site-navbar">
+  <a href="../index.html" class="navbar-logo">
+    <img src="../assets/siteseeing-logo-white.svg" alt="Siteseeing" class="navbar-logo-img">
+  </a>
+</nav>
+
+<header class="detail-header">
+  <div class="detail-header-inner">
+    <span class="detail-section-tag">Webdesign</span>
+    <h1 class="detail-title">Firefox 162 schließt die Lücke: Seitenübergänge per CSS funktionieren jetzt in allen großen Browsern</h1>
+  </div>
+</header>
+
+<div class="detail-body">
+  <div class="detail-top-nav">
+    <a class="detail-back" href="../index.html"><span class="detail-back-arrow">←</span> Alle Trends</a>
+    <time class="detail-date">11. Dezember 2026</time>
+  </div>
+
+  <p class="detail-lead">Seit dem 8. Dezember animiert auch Firefox Übergänge zwischen zwei Seiten derselben Website. Damit ist eine der gefragtesten Webdesign-Fähigkeiten der letzten Jahre browserübergreifend verfügbar: weiche, markenprägende Seitenwechsel ohne JavaScript-Framework.</p>
+
+  <p class="detail-analysis-label">Detailanalyse</p>
+  <div class="detail-analysis">
+    <p>Firefox 162 unterstützt laut MDN-Release-Notes Cross-Document View Transitions über die At-Rule @view-transition. Hinzu kommen der types-Deskriptor für unterschiedliche Übergangsarten, die Events pageswap und pagereveal sowie blocking=„render“ auf link-, script- und style-Elementen. Chrome bietet das Feature seit Version 126, Safari seit 18.2 – mit Firefox ist das Trio nun komplett. Gleichzeitig liefert Firefox 162 weitere Neuerungen wie background-clip: border-area und die Selektoren :heading.</p>
+    <p>Der praktische Effekt: Websites, die bereits @view-transition { navigation: auto; } in ihrem CSS haben, animieren in Firefox ab sofort ohne Codeänderung. Entwickler Pouya Moradzad weist auf typische Stolperfallen hin: Beide Seiten müssen das Opt-in enthalten, die Regel sollte in prefers-reduced-motion: no-preference gekapselt werden, und doppelte view-transition-name-Werte brechen die Animation. Zusammen mit link rel=„expect“ und blocking=„render“ lässt sich sicherstellen, dass das Zielelement vor dem Übergang bereits geparst ist.</p>
+    <span class="detail-stat">Chrome seit Version 126, Safari seit 18.2, Firefox seit 162: Cross-Document View Transitions sind jetzt in allen drei großen Browser-Engines verfügbar.</span>
+    <p>Für klassische CMS-Websites – WordPress, Webflow, TYPO3 – ist das ein Wendepunkt: App-artige Übergänge waren bisher meist Single-Page-Apps vorbehalten. Nun reichen wenige Zeilen CSS, die als Progressive Enhancement in nicht unterstützenden Umgebungen einfach entfallen. Zu beachten bleiben die Same-Origin-Beschränkung und ein sorgfältiger Umgang mit Bewegung für Nutzer mit Bewegungsempfindlichkeit.</p>
+  </div>
+
+  <div class="detail-insight">
+    <p class="detail-insight-label">Für Siteseeing</p>
+    <h3 class="detail-insight-title">Seitenübergänge als Brand-Element in Website-Relaunches verankern</h3>
+    <p class="detail-insight-text">Siteseeing realisiert viele Unternehmenswebsites als Multi-Page-Sites auf CMS-Basis. Mit der vollständigen Browserunterstützung können Übergänge zwischen Seiten jetzt bewusst als Teil der Markeninszenierung gestaltet werden – etwa ein Produktbild, das von der Übersicht in die Detailseite „wandert“. Das ist ein konkretes Verkaufsargument in Relaunch-Pitches: wahrnehmbar hochwertigeres Erlebnis ohne Mehraufwand für ein SPA-Framework, barrierearm über prefers-reduced-motion abgesichert.</p>
+    <p class="detail-massnahme-label">Sofortmaßnahme</p>
+    <p class="detail-massnahme">Auf einer bestehenden Siteseeing-Kundenwebsite in einer Staging-Umgebung @view-transition { navigation: auto; } innerhalb von prefers-reduced-motion: no-preference ergänzen, in Chrome, Safari und Firefox 162 testen und als 20-Sekunden-Screencast für den nächsten Kunden-Jour-fixe aufnehmen.</p>
+  </div>
+
+  <div class="detail-sources">
+    <p class="detail-sources-label">Quellen</p>
+    <ul>
+      <li><a href="https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162" target="_blank" rel="noopener noreferrer">MDN: Firefox 162 release notes for developers (8. Dezember 2026)</a></li>
+      <li><a href="https://dev.to/pouyamoradzad/firefox-162-ships-cross-document-view-transitions-so-your-old-opt-in-just-went-live-2i35" target="_blank" rel="noopener noreferrer">DEV Community: Firefox 162 ships cross-document view transitions, so your old opt-in just went live (8. Dezember 2026)</a></li>
+      <li><a href="https://brainstormsandraves.com/css/view-transitions-2026/" target="_blank" rel="noopener noreferrer">Brainstorms and Raves: The View Transitions API in 2026 (August 2026)</a></li>
+    </ul>
+  </div>
+
+  <nav class="detail-nav">
+    <a class="detail-nav-item" href="new-york-philharmonic-rebrand-jkr.html"><span class="detail-nav-dir">← Vorheriger Trend</span><span class="detail-nav-title">New York Philharmonic: JKR holt das Orchester vom Konzertsaal auf die Straße</span></a>
+    <a class="detail-nav-item next" href="figma-agent-sicherheit-prototyping.html"><span class="detail-nav-dir">Nächster Trend →</span><span class="detail-nav-title">Figma Agent wird erwachsen: Sicherheitsarchitektur, Video-Referenzen und KI-Prototyping</span></a>
+  </nav>
+</div>
+
+<footer><div class="footer-inner"><p class="footer-text"><strong>Siteseeing Trend Radar · 2026</strong></p><span class="footer-badge">Erstellt mit <span>Claude Code</span></span></div></footer>
+<script>
+(function(){
+  function nextFriday9(){var n=new Date(),t=new Date(n),d=(5-n.getDay()+7)%7;if(d===0&&n.getHours()>=9)d=7;t.setDate(n.getDate()+d);t.setHours(9,0,0,0);return t;}
+  function update(){var diff=nextFriday9()-new Date(),days=Math.floor(diff/86400000),hours=Math.floor((diff%86400000)/3600000),mins=Math.floor((diff%3600000)/60000);var secs=Math.floor((diff%60000)/1000);var txt=days+'T '+String(hours).padStart(2,'0')+':'+String(mins).padStart(2,'0')+':'+String(secs).padStart(2,'0');document.querySelectorAll('.navbar-countdown').forEach(function(el){el.textContent=txt;});}
+  update();setInterval(update,1000);
+})();
+</script>
+<script src="../assets/main.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Figma Agent wird erwachsen: Sicherheitsarchitektur, Video-Referenzen und KI-Prototyping – Siteseeing Trend Radar</title>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="stylesheet" href="../assets/style.css?v=8">
+</head>
+<body>
+
+<nav class="site-navbar">
+  <a href="../index.html" class="navbar-logo">
+    <img src="../assets/siteseeing-logo-white.svg" alt="Siteseeing" class="navbar-logo-img">
+  </a>
+</nav>
+
+<header class="detail-header">
+  <div class="detail-header-inner">
+    <span class="detail-section-tag">UX / UI Design</span>
+    <h1 class="detail-title">Figma Agent wird erwachsen: Sicherheitsarchitektur, Video-Referenzen und KI-Prototyping</h1>
+  </div>
+</header>
+
+<div class="detail-body">
+  <div class="detail-top-nav">
+    <a class="detail-back" href="../index.html"><span class="detail-back-arrow">←</span> Alle Trends</a>
+    <time class="detail-date">11. Dezember 2026</time>
+  </div>
+
+  <p class="detail-lead">In der ersten Dezemberwoche hat Figma seinen Agenten an zwei Fronten ausgebaut: Unter der Haube mit einer detailliert dokumentierten Sicherheitsarchitektur, an der Oberfläche mit Video-Anhängen und Prototyping per Prompt. Für Unternehmen, die KI-Agenten in Designdateien bisher skeptisch sahen, ist das ein wichtiges Signal.</p>
+
+  <p class="detail-analysis-label">Detailanalyse</p>
+  <div class="detail-analysis">
+    <p>Im Blogpost vom 2. Dezember beschreiben drei Figma-Security-Engineers, wie der Multiplayer-Agent abgesichert wird. Zwei Bedrohungen stehen im Fokus: ein fehlgeleiteter Agent – etwa durch Prompt Injection – und ein böswilliger Collaborator, der an die Credentials anderer Bearbeiter gelangen will. Die Antwort: Für jeden Prompt wird ein eigenes signiertes Token mit festem Profil ausgestellt, das nur für eine Datei gilt. Ein Token für Datei A wird für Datei B abgelehnt – selbst wenn derselbe Nutzer beide besitzt. Tokens für das AI-Gateway laufen nach zwei Stunden ab.</p>
+    <p>Ausgehende Requests mit Body gehen standardmäßig nur an freigegebene Hosts; Admins können den allgemeinen Internetzugriff für Agent und Make komplett abschalten. Jeder Bearbeiter erhält pro Datei eine eigene Sandbox, Tokens sind an diese gebunden. Parallel erweiterte Figma die Funktionen: Seit dem 4. Dezember lassen sich MP4-Videos bis 50 MB als visuelle Referenz an den Agenten anhängen, seit dem 10. Dezember verbindet der Agent ausgewählte Frames per Prompt zu interaktiven Prototypen, erstellt interaktive Komponenten-Sets und wendet Motion-Variablen des Teams an. Enterprise-Admins können zudem Gastrechte nach E-Mail-Domain steuern.</p>
+    <span class="detail-stat">Ein Token pro Prompt, gültig für genau eine Datei und maximal zwei Stunden – Figmas Antwort auf Prompt Injection im Multiplayer-Canvas.</span>
+    <p>Die Kombination ist kein Zufall: Je mehr der Agent eigenständig in Dateien schreibt, desto wichtiger werden nachvollziehbare Grenzen. Figmas Offenheit über Token-Profile und Shadow-Mode-Tests liefert IT- und Datenschutzabteilungen erstmals belastbare Argumente. Für Designteams verschiebt sich die Prototyping-Arbeit: Das Verdrahten von Flows wird zur Prompt-Aufgabe, die Gestaltung von Motion-Variablen und Interaktionslogik gewinnt an Bedeutung.</p>
+  </div>
+
+  <div class="detail-insight">
+    <p class="detail-insight-label">Für Siteseeing</p>
+    <h3 class="detail-insight-title">Agent-Freigaben bei Enterprise-Kunden aktiv begleiten</h3>
+    <p class="detail-insight-text">Bei vielen größeren Siteseeing-Kunden scheitert der Einsatz von KI-Funktionen in Figma nicht am Nutzen, sondern an Freigaben durch IT-Security und Datenschutz. Figmas dokumentierte Architektur – Datei-Scope, Egress-Allowlists, abschaltbarer Internetzugriff, Domain-basierte Gastrechte – liefert genau die Fakten, die diese Abteilungen brauchen. Siteseeing kann sich als Partner positionieren, der eine Agent-Policy für das Design-Team des Kunden mit erarbeitet und gleichzeitig zeigt, wie Prototyping per Agent die Abstimmungszyklen verkürzt.</p>
+    <p class="detail-massnahme-label">Sofortmaßnahme</p>
+    <p class="detail-massnahme">Einen einseitigen „Figma-Agent-Security-Steckbrief“ auf Deutsch erstellen (Token-Scope, 2-Stunden-Ablauf, Egress-Kontrolle, Admin-Schalter, Gastrechte nach Domain) und ihn dem Ansprechpartner des Enterprise-Kunden schicken, bei dem KI-Funktionen in Figma aktuell noch gesperrt sind.</p>
+  </div>
+
+  <div class="detail-sources">
+    <p class="detail-sources-label">Quellen</p>
+    <ul>
+      <li><a href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/" target="_blank" rel="noopener noreferrer">Figma Blog: How we secure Figma's multiplayer agent platform (2. Dezember 2026)</a></li>
+      <li><a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener noreferrer">Figma Release Notes: Video-Anhänge, Prototyping mit dem Agent, Gastrechte nach Domain (Dezember 2026)</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/24004778051479-Make-interactions-with-AI" target="_blank" rel="noopener noreferrer">Figma Help Center: Prototype with the Figma agent</a></li>
+    </ul>
+  </div>
+
+  <nav class="detail-nav">
+    <a class="detail-nav-item" href="firefox-162-view-transitions.html"><span class="detail-nav-dir">← Vorheriger Trend</span><span class="detail-nav-title">Firefox 162 schließt die Lücke: Seitenübergänge per CSS funktionieren jetzt in allen großen Browsern</span></a>
+    <a class="detail-nav-item next" href="nng-ki-mock-daten-prototypen.html"><span class="detail-nav-dir">Nächster Trend →</span><span class="detail-nav-title">NN/g: Mit KI realistische Mock-Daten erzeugen – das Ende von Lorem Ipsum im Usability-Test</span></a>
+  </nav>
+</div>
+
+<footer><div class="footer-inner"><p class="footer-text"><strong>Siteseeing Trend Radar · 2026</strong></p><span class="footer-badge">Erstellt mit <span>Claude Code</span></span></div></footer>
+<script>
+(function(){
+  function nextFriday9(){var n=new Date(),t=new Date(n),d=(5-n.getDay()+7)%7;if(d===0&&n.getHours()>=9)d=7;t.setDate(n.getDate()+d);t.setHours(9,0,0,0);return t;}
+  function update(){var diff=nextFriday9()-new Date(),days=Math.floor(diff/86400000),hours=Math.floor((diff%86400000)/3600000),mins=Math.floor((diff%3600000)/60000);var secs=Math.floor((diff%60000)/1000);var txt=days+'T '+String(hours).padStart(2,'0')+':'+String(mins).padStart(2,'0')+':'+String(secs).padStart(2,'0');document.querySelectorAll('.navbar-countdown').forEach(function(el){el.textContent=txt;});}
+  update();setInterval(update,1000);
+})();
+</script>
+<script src="../assets/main.js?v=8"></script>
+</body>
+</html>
