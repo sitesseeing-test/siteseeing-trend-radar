@@ -21,6 +21,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Nav dots: colored circle before each linked article title
   var navCategoryColors = {
+    'figma-sites-ende-figma-make': '#9182DB',
+    'figma-agent-memory-modellwahl': '#E94F4E',
+    'aws-identitaet-koto-bausteine': '#2D9C8A',
+    'nng-ki-ux-sechs-kompetenzen': '#E94F4E',
+    'flora-ivy-kreativ-agent': '#E94F4E',
+    'design-system-doku-ki-ready': '#E94F4E',
     'figma-canvas-in-chatgpt': '#E94F4E',
     'css-wrapped-2026': '#9182DB',
     'new-york-philharmonic-rebrand-jkr': '#2D9C8A',
