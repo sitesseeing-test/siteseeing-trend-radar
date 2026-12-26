@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation im Browser gestalten: Was modernes CSS kann und kein Design-Tool abbildet – Siteseeing Trend Radar</title>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="stylesheet" href="../assets/style.css?v=8">
+</head>
+<body>
+
+<nav class="site-navbar">
+  <a href="../index.html" class="navbar-logo">
+    <img src="../assets/siteseeing-logo-white.svg" alt="Siteseeing" class="navbar-logo-img">
+  </a>
+</nav>
+
+<header class="detail-header">
+  <div class="detail-header-inner">
+    <span class="detail-section-tag">Webdesign</span>
+    <h1 class="detail-title">Navigation im Browser gestalten: Was modernes CSS kann und kein Design-Tool abbildet</h1>
+  </div>
+</header>
+
+<div class="detail-body">
+  <div class="detail-top-nav">
+    <a class="detail-back" href="../index.html"><span class="detail-back-arrow">←</span> Alle Trends</a>
+    <time class="detail-date">26. Dezember 2026</time>
+  </div>
+
+  <p class="detail-lead">Eine Navigation gilt als gelöstes Problem: Logo links, Links rechts, mobil ein Burger-Menü. Design Engineer Ahmad Shadeed zerlegt diese Gewohnheit in einem ausführlichen Praxisartikel und zeigt, warum der Browser für solche Komponenten inzwischen der bessere Entwurfsort ist als das Design-Tool.</p>
+
+  <p class="detail-analysis-label">Detailanalyse</p>
+  <div class="detail-analysis">
+    <p>Shadeed versteht Navigation als Kette von Entscheidungen, die sich gegenseitig beeinflussen: Wie viele Links gibt es heute und wie viele morgen? Was passiert, wenn ein Call-to-Action dazukommt oder das Logo größer wird? Am Beispiel einer Website für seine Tochter arbeitet er sich vom einfachen Flexbox-Layout bis zur fertigen Komponente vor. Unterwegs korrigiert er verbreitete Fehler, etwa Innenabstände am Listencontainer statt an den Links: Nur am Link vergrößern sie auch die Klickfläche.</p>
+    <p>Der interessanteste Teil betrifft das responsive Verhalten. Ein KI-Modell liefere typischerweise einen Umschalt-Button, sobald der Platz knapp wird, selbst bei nur zwei Menüpunkten. Shadeed lässt den Header stattdessen mit :has() seine Einträge zählen. Bei zwei Links werden sie groß und zentriert dargestellt, ab zehn rutscht die Navigation in eine eigene Zeile; sogar der Hero-Bereich darunter passt sich an. Geschaltet wird das über Container Style Queries, die laut Artikel seit Mai 2026 in allen großen Browsern funktionieren. Weil der Header auf seinen Container statt auf das Fenster reagiert, bleibt er auch in einer Seitenleiste intakt.</p>
+    <span class="detail-stat">Seit Mai 2026 Baseline: Container Style Queries laufen in Chrome, Edge, Firefox und Safari. „flex-wrap: balance“ unterstützen dagegen bislang nur Chrome und Edge.</span>
+    <p>Für die Feinarbeit ließ sich Shadeed per KI ein eigenes Playground bauen, mit Reglern für Layout, Linkanzahl, Farben und Zufallswerte. Das ist ein brauchbares Muster für den Alltag: KI erzeugt nicht das fertige Design, sondern das Werkzeug, mit dem Menschen es gestalten. Seine Einladung lautet entsprechend, neue CSS-Funktionen selbst auszuprobieren, statt Änderungen nur an einen Agenten zu delegieren. Ganz neue Bausteine wie random() sollten vor dem Einsatz auf Browser-Support geprüft und mit Fallbacks versehen werden.</p>
+  </div>
+
+  <div class="detail-insight">
+    <p class="detail-insight-label">Für Siteseeing</p>
+    <h3 class="detail-insight-title">Komponenten-Playgrounds als neues Übergabeformat</h3>
+    <p class="detail-insight-text">Statische Figma-Screens zeigen Kunden drei Breakpoints, aber nicht, was beim elften Menüpunkt passiert. Siteseeing kann kritische Komponenten wie Header, Filter oder Produktkarten künftig als kleines Browser-Playground übergeben, in dem Kunden Inhalte und Breiten selbst verändern. Das macht Belastungsgrenzen früh sichtbar, verkürzt Abstimmungen mit der Entwicklung und unterscheidet Siteseeing von Agenturen, die nur Bilder von Websites liefern.</p>
+    <p class="detail-massnahme-label">Sofortmaßnahme</p>
+    <p class="detail-massnahme">Den Header eines aktuellen Kundenprojekts als HTML-Prototyp mit Reglern für Linkanzahl und Containerbreite aufsetzen und mit zwei, sechs und zehn Menüpunkten testen.</p>
+  </div>
+
+  <div class="detail-sources">
+    <p class="detail-sources-label">Quellen</p>
+    <ul>
+      <li><a href="https://ishadeed.com/article/navigation-in-the-browser/" target="_blank" rel="noopener noreferrer">Ahmad Shadeed: Designing a navigation in the browser (21. Dezember 2026)</a></li>
+      <li><a href="https://web-standards.dev/news/2026/12/designing-a-navigation-in-the-browser/" target="_blank" rel="noopener noreferrer">Web Standards: Designing a navigation in the browser (25. Dezember 2026)</a></li>
+    </ul>
+  </div>
+
+  <nav class="detail-nav">
+    <a class="detail-nav-item" href="ux-research-methoden-stellenmarkt.html"><span class="detail-nav-dir">← Vorheriger Trend</span><span class="detail-nav-title">3.719 Stellenanzeigen ausgewertet: Drei Methoden beherrschen den UX-Research-Jobmarkt</span></a>
+    <a class="detail-nav-item next" href="figma-sites-ende-figma-make.html"><span class="detail-nav-dir">Nächster Trend →</span><span class="detail-nav-title">Figma stellt Sites ein: Der Website-Bau wandert bis 1. Februar komplett in Figma Make</span></a>
+  </nav>
+</div>
+
+<footer><div class="footer-inner"><p class="footer-text"><strong>Siteseeing Trend Radar · 2026</strong></p><span class="footer-badge">Erstellt mit <span>Claude Code</span></span></div></footer>
+<script>
+(function(){
+  function nextFriday9(){var n=new Date(),t=new Date(n),d=(5-n.getDay()+7)%7;if(d===0&&n.getHours()>=9)d=7;t.setDate(n.getDate()+d);t.setHours(9,0,0,0);return t;}
+  function update(){var diff=nextFriday9()-new Date(),days=Math.floor(diff/86400000),hours=Math.floor((diff%86400000)/3600000),mins=Math.floor((diff%3600000)/60000);var secs=Math.floor((diff%60000)/1000);var txt=days+'T '+String(hours).padStart(2,'0')+':'+String(mins).padStart(2,'0')+':'+String(secs).padStart(2,'0');document.querySelectorAll('.navbar-countdown').forEach(function(el){el.textContent=txt;});}
+  update();setInterval(update,1000);
+})();
+</script>
+<script src="../assets/main.js?v=8"></script>
+</body>
+</html>

@@ -21,6 +21,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Nav dots: colored circle before each linked article title
   var navCategoryColors = {
+    'smashing-ki-empfehlungen-verantwortung': '#E94F4E',
+    'google-identitaet-energie-wortmarke': '#2D9C8A',
+    'ideogram-layerize-editierbare-ebenen': '#E94F4E',
+    'ux-research-methoden-stellenmarkt': '#E94F4E',
+    'navigation-im-browser-gestalten': '#9182DB',
     'figma-sites-ende-figma-make': '#9182DB',
     'figma-agent-memory-modellwahl': '#E94F4E',
     'aws-identitaet-koto-bausteine': '#2D9C8A',
